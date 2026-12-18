@@ -1,5 +1,5 @@
 ===============================================
-DVPWA -- Damn Vulnerable Python Web Application !
+DVPWA -- Damn Vulnerable Python Web Application !!
 ===============================================
 
 .. image:: https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg
@@ -7,7 +7,7 @@ DVPWA -- Damn Vulnerable Python Web Application !
    :align: center
    :target: https://stand-with-ukraine.pp.ua..
 
-Description !!
+Description !! PR
 ===========
 
 DVPWA was inspired by famous `dvwa`_ project and `bobby-tables xkcd comics`_.
